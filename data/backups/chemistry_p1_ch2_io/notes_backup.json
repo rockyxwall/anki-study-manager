@@ -1,0 +1,696 @@
+[
+  {
+    "noteId": 1796616931006,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0514:top=.0618:width=.9309:height=.1669:oi=1}}<br>{{c2::image-occlusion:rect:left=.0506:top=.2786:width=.4427:height=.0565:oi=1}}<br>{{c3::image-occlusion:rect:left=.0514:top=.3929:width=.9356:height=.0972:oi=1}}<br>{{c4::image-occlusion:rect:left=.0498:top=.5545:width=.9356:height=.159:oi=1}}<br>{{c5::image-occlusion:rect:left=.0498:top=.7713:width=.9356:height=.0525:oi=1}}<br>{{c6::image-occlusion:rect:left=.0498:top=.8817:width=.9356:height=.1025:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-3d7019064a69d45f75f764978d17d30644f23eff.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796616931,
+    "cards": [
+      1796616931011,
+      1796616931010,
+      1796616931012,
+      1796616931007,
+      1796616931008,
+      1796616931009
+    ]
+  },
+  {
+    "noteId": 1796617027655,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0546:top=.0529:width=.9207:height=.1017:oi=1}}<br>{{c2::image-occlusion:rect:left=.0545:top=.2193:width=.9207:height=.1017:oi=1}}<br>{{c3::image-occlusion:rect:left=.0545:top=.3857:width=.9207:height=.1017:oi=1}}<br>{{c4::image-occlusion:rect:left=.0522:top=.5495:width=.9207:height=.1017:oi=1}}<br>{{c5::image-occlusion:rect:left=.053:top=.7146:width=.9207:height=.1017:oi=1}}<br>{{c6::image-occlusion:rect:left=.0522:top=.8771:width=.9207:height=.1017:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-ec36bb184c1ae338ad5cad59f258425967668d03.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796617027,
+    "cards": [
+      1796617027659,
+      1796617027655,
+      1796617027658,
+      1796617027656,
+      1796617027657,
+      1796617027660
+    ]
+  },
+  {
+    "noteId": 1796617098679,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0491:top=.1063:width=.9317:height=.2033:oi=1}}<br>{{c2::image-occlusion:rect:left=.0459:top=.4404:width=.9317:height=.1168:oi=1}}<br>{{c3::image-occlusion:rect:left=.0459:top=.6577:width=.9317:height=.1168:oi=1}}<br>{{c4::image-occlusion:rect:left=.0451:top=.8633:width=.9317:height=.1168:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-166061cad682b17f3f63a068000c01685cabde27.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796617098,
+    "cards": [
+      1796617098681,
+      1796617098680,
+      1796617098682,
+      1796617098679
+    ]
+  },
+  {
+    "noteId": 1796617240675,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0491:top=.1288:width=.9278:height=.1885:oi=1}}<br>{{c2::image-occlusion:rect:left=.0522:top=.4322:width=.9278:height=.1126:oi=1}}<br>{{c3::image-occlusion:rect:left=.0514:top=.6506:width=.9278:height=.1126:oi=1}}<br>{{c4::image-occlusion:rect:left=.0522:top=.8574:width=.9278:height=.1126:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-94097633a5c2b0904f9b67d9c2a176f0f1c9548d.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796617240,
+    "cards": [
+      1796617240675,
+      1796617240676,
+      1796617240677,
+      1796617240678
+    ]
+  },
+  {
+    "noteId": 1796617347233,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.053:top=.0688:width=.9207:height=.1139:oi=1}}<br>{{c2::image-occlusion:rect:left=.053:top=.2646:width=.9207:height=.1139:oi=1}}<br>{{c3::image-occlusion:rect:left=.053:top=.4632:width=.9207:height=.1139:oi=1}}<br>{{c4::image-occlusion:rect:left=.0537:top=.6562:width=.9207:height=.0639:oi=1}}<br>{{c5::image-occlusion:rect:left=.0522:top=.7896:width=.9207:height=.0639:oi=1}}<br>{{c6::image-occlusion:rect:left=.0529:top=.9229:width=.9207:height=.0639:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-8c939e7e0cc16b18fc7f4cca70018d17ad8a3086.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796617347,
+    "cards": [
+      1796617347234,
+      1796617347236,
+      1796617347233,
+      1796617347238,
+      1796617347235,
+      1796617347237
+    ]
+  },
+  {
+    "noteId": 1796617411606,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.053:top=.0574:width=.9199:height=.3698:oi=1}}<br>{{c2::image-occlusion:rect:left=.0506:top=.5419:width=.9223:height=.4445:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-ae9247f62f3ebc34d3c337c725629f9a908fbbab.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796617411,
+    "cards": [
+      1796617411606,
+      1796617411607
+    ]
+  },
+  {
+    "noteId": 1796617512388,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0553:top=.0567:width=.9223:height=.4129:oi=1}}<br>{{c2::image-occlusion:rect:left=.0561:top=.5358:width=.9223:height=.4453:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-f0a15fea4ca6c882c66dd1264234bd9673a8e24c.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796617512,
+    "cards": [
+      1796617512389,
+      1796617512388
+    ]
+  },
+  {
+    "noteId": 1796618293484,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0519:top=.0357:width=.9192:height=.4253:oi=1}}<br>{{c2::image-occlusion:rect:left=.0519:top=.5029:width=.9153:height=.079:oi=1}}<br>{{c3::image-occlusion:rect:left=.0557:top=.6226:width=.9134:height=.3707:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-38fe35443a1481b948a589c3ef0050f96d0f0e00.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618293,
+    "cards": [
+      1796618293486,
+      1796618293485,
+      1796618293487
+    ]
+  },
+  {
+    "noteId": 1796618385241,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0561:top=.0671:width=.6374:height=.3394:oi=1}}<br>{{c2::image-occlusion:rect:left=.0538:top=.4694:width=.6374:height=.5049:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-2b79915ace3b02bdec3cc81db98e5bb173fd6f2a.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618385,
+    "cards": [
+      1796618385242,
+      1796618385241
+    ]
+  },
+  {
+    "noteId": 1796618517533,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0483:top=.0624:width=.9349:height=.1278:oi=1}}<br>{{c2::image-occlusion:rect:left=.0498:top=.2481:width=.9348:height=.2465:oi=1}}<br>{{c3::image-occlusion:rect:left=.049:top=.5571:width=.9348:height=.2465:oi=1}}<br>{{c4::image-occlusion:rect:left=.0498:top=.8645:width=.9348:height=.1232:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-07a0375d9a1f793cb09e7ded989a27af4df70283.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618517,
+    "cards": [
+      1796618517535,
+      1796618517536,
+      1796618517533,
+      1796618517534
+    ]
+  },
+  {
+    "noteId": 1796618576950,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0488:top=.0346:width=.9307:height=.2103:oi=1}}<br>{{c2::image-occlusion:rect:left=.0469:top=.2833:width=.9307:height=.3416:oi=1}}<br>{{c3::image-occlusion:rect:left=.0478:top=.6575:width=.9307:height=.3326:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-d7385e7f16312ea5fc10978372c47210d06aed7a.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618576,
+    "cards": [
+      1796618576951,
+      1796618576952,
+      1796618576950
+    ]
+  },
+  {
+    "noteId": 1796618703717,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0542:top=.0474:width=.9256:height=.1278:oi=1}}<br>{{c2::image-occlusion:rect:left=.055:top=.2182:width=.9256:height=.1662:oi=1}}<br>{{c3::image-occlusion:rect:left=.0567:top=.4332:width=.9256:height=.1662:oi=1}}<br>{{c4::image-occlusion:rect:left=.055:top=.6412:width=.9256:height=.3452:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-6b1f3c8489dbde168eff63a9ca6232160a900777.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618703,
+    "cards": [
+      1796618703719,
+      1796618703718,
+      1796618703717,
+      1796618703720
+    ]
+  },
+  {
+    "noteId": 1796618821037,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0522:top=.0546:width=.9309:height=.2397:oi=1}}<br>{{c2::image-occlusion:rect:left=.0545:top=.3422:width=.9309:height=.1664:oi=1}}<br>{{c3::image-occlusion:rect:left=.0545:top=.5526:width=.9309:height=.1118:oi=1}}<br>{{c4::image-occlusion:rect:left=.0545:top=.711:width=.9309:height=.2783:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-1f2a39a6fcfdd157e6e37094016b1e68cea53682.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618821,
+    "cards": [
+      1796618821039,
+      1796618821038,
+      1796618821037,
+      1796618821040
+    ]
+  },
+  {
+    "noteId": 1796618925200,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0593:top=.0604:width=.9294:height=.2126:oi=1}}<br>{{c2::image-occlusion:rect:left=.0577:top=.3346:width=.9294:height=.1597:oi=1}}<br>{{c3::image-occlusion:rect:left=.0577:top=.5585:width=.9294:height=.1597:oi=1}}<br>{{c4::image-occlusion:rect:left=.0585:top=.7799:width=.9294:height=.2138:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-73f553673c67e1d6e801b53709f27b329b73e318.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796618925,
+    "cards": [
+      1796618925203,
+      1796618925201,
+      1796618925200,
+      1796618925202
+    ]
+  },
+  {
+    "noteId": 1796619002038,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0536:top=.0497:width=.9338:height=.1429:oi=1}}<br>{{c2::image-occlusion:rect:left=.0528:top=.2449:width=.9338:height=.1824:oi=1}}<br>{{c3::image-occlusion:rect:left=.052:top=.4866:width=.9338:height=.2742:oi=1}}<br>{{c4::image-occlusion:rect:left=.0512:top=.8155:width=.9338:height=.1731:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-574b7e5e9a3cf210268e8a0ce6c71ab3476f5536.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796619002,
+    "cards": [
+      1796619002040,
+      1796619002038,
+      1796619002041,
+      1796619002039
+    ]
+  },
+  {
+    "noteId": 1796619103611,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0564:top=.0474:width=.9339:height=.2789:oi=1}}<br>{{c2::image-occlusion:rect:left=.0564:top=.3751:width=.9339:height=.1441:oi=1}}<br>{{c3::image-occlusion:rect:left=.053:top=.5657:width=.9339:height=.423:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-12538ea4a31fbc8275811df28f7562e3820ffa95.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796619103,
+    "cards": [
+      1796619103611,
+      1796619103612,
+      1796619103613
+    ]
+  },
+  {
+    "noteId": 1796619164350,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0546:top=.0653:width=.9356:height=.3595:oi=1}}<br>{{c2::image-occlusion:rect:left=.053:top=.5313:width=.9356:height=.454:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-18ac278a1f241bf554fa567ef91f3726323e1c7c.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796619164,
+    "cards": [
+      1796619164351,
+      1796619164352
+    ]
+  },
+  {
+    "noteId": 1796619261518,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0569:top=.0778:width=.9207:height=.4724:oi=1}}<br>{{c2::image-occlusion:rect:left=.0569:top=.6506:width=.9207:height=.3307:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-f0e71134b546635067ae7dda627d50651baa7272.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796619261,
+    "cards": [
+      1796619261519,
+      1796619261518
+    ]
+  },
+  {
+    "noteId": 1796619317683,
+    "profile": "rockyxwall",
+    "tags": [
+      "chemistry::p1::ch2::a+b"
+    ],
+    "fields": {
+      "Occlusion": {
+        "value": "{{c1::image-occlusion:rect:left=.0546:top=.1021:width=.9349:height=.3145:oi=1}}<br>{{c2::image-occlusion:rect:left=.0538:top=.5434:width=.9317:height=.4178:oi=1}}<br>",
+        "order": 0
+      },
+      "Image": {
+        "value": "<img src=\"paste-1ebd950e84e5884a87148fea8ca930b523b71f2e.jpg\">",
+        "order": 1
+      },
+      "Header": {
+        "value": "",
+        "order": 2
+      },
+      "Back Extra": {
+        "value": "",
+        "order": 3
+      },
+      "Comments": {
+        "value": "",
+        "order": 4
+      }
+    },
+    "modelName": "Image Occlusion",
+    "mod": 1796619317,
+    "cards": [
+      1796619317683,
+      1796619317684
+    ]
+  }
+]
