@@ -21,10 +21,81 @@ const isDryRun = process.argv.includes('--dry-run');
 const isRestore = process.argv.includes('--restore');
 
 const frontTemplate = `<div class="cloze-wrap cloze-front">
-  <div class="cloze-main">
+  <div class="cloze-main" id="cloze-front-main">
     {{cloze:Text}}
   </div>
-</div>`;
+  <div id="raw-text-src" style="display:none">{{Text}}</div>
+</div>
+<script>
+  (function () {
+    var main = document.getElementById('cloze-front-main');
+    var src = document.getElementById('raw-text-src');
+    if (!main || !src) return;
+    var firstCloze = main.querySelector('.cloze[data-ordinal]');
+    var ord = firstCloze ? firstCloze.getAttribute('data-ordinal') : '1';
+    var raw = src.innerHTML;
+    if (src.parentNode) src.parentNode.removeChild(src);
+    if (!raw || raw.indexOf('{{c') === -1) return;
+
+    function parseClozes(str, depth) {
+      var out = '';
+      var i = 0;
+      while (i < str.length) {
+        var start = str.indexOf('{{c', i);
+        if (start === -1) {
+          out += str.slice(i);
+          break;
+        }
+        out += str.slice(i, start);
+        var colon = str.indexOf('::', start + 3);
+        var num = str.slice(start + 3, colon);
+        if (colon === -1 || !/^\\d+$/.test(num)) {
+          out += str.slice(start, start + 3);
+          i = start + 3;
+          continue;
+        }
+        var j = colon + 2;
+        var braceDepth = 1;
+        while (j < str.length && braceDepth > 0) {
+          if (str[j] === '{' && str[j + 1] === '{') {
+            braceDepth++;
+            j += 2;
+          } else if (str[j] === '}' && str[j + 1] === '}') {
+            braceDepth--;
+            if (braceDepth === 0) break;
+            j += 2;
+          } else {
+            j++;
+          }
+        }
+        if (braceDepth !== 0) {
+          out += str.slice(start);
+          break;
+        }
+        var inner = str.slice(colon + 2, j);
+        var bd = 0, hintIdx = -1;
+        for (var k = 0; k < inner.length - 1; k++) {
+          if (inner[k] === '{' && inner[k + 1] === '{') { bd++; k++; }
+          else if (inner[k] === '}' && inner[k + 1] === '}') { bd--; k++; }
+          else if (bd === 0 && inner[k] === ':' && inner[k + 1] === ':') { hintIdx = k; }
+        }
+        if (hintIdx !== -1) {
+          inner = inner.slice(0, hintIdx);
+        }
+        var parsedInner = parseClozes(inner, depth + (num === ord ? 1 : 0));
+        if (num === ord && depth === 0) {
+          out += '<span class="cloze-mask">' + parsedInner + '</span>';
+        } else {
+          out += parsedInner;
+        }
+        i = j + 2;
+      }
+      return out;
+    }
+
+    main.innerHTML = parseClozes(raw, 0);
+  })();
+</script>`;
 
 const backTemplate = `<div class="cloze-wrap cloze-back">
   <div class="cloze-main">
@@ -57,7 +128,7 @@ body {
 
 .card {
   font-family: "Hind Siliguri", "Noto Sans Bengali", "SolaimanLipi", "Segoe UI", Arial, sans-serif;
-  font-size: 19px;
+  font-size: 21.5px;
   line-height: 1.65;
   text-align: left;
   direction: ltr;
@@ -88,19 +159,38 @@ body {
   border: 1px solid #cbd5e1;
   border-radius: 8px;
   padding: 16px 20px;
-  font-size: 16.5px;
+  font-size: 18.5px;
   line-height: 1.6;
   color: #334155;
 }
 
-.cloze-front .cloze {
-  font-weight: 700;
-  color: #0284c7;
+.cloze-front .cloze,
+.cloze-front .cloze-mask {
+  font-weight: inherit;
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background: rgba(15, 118, 110, 0.12);
+  border-bottom: 2px dotted rgba(15, 118, 110, 0.65);
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  user-select: none;
+}
+
+.cloze-front .cloze *,
+.cloze-front .cloze-mask * {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
 }
 
 .cloze-back .cloze {
   font-weight: inherit;
   color: inherit;
+}
+
+.kw {
+  color: #0284c7;
+  font-weight: 700;
 }
 
 img {
@@ -124,18 +214,26 @@ img {
   color: #cbd5e1;
 }
 
-.nightMode .cloze-front .cloze {
-  color: #38bdf8;
+.nightMode .cloze-front .cloze,
+.nightMode .cloze-front .cloze-mask {
+  color: transparent !important;
+  -webkit-text-fill-color: transparent !important;
+  background: rgba(45, 212, 191, 0.14);
+  border-bottom-color: rgba(45, 212, 191, 0.65);
 }
 
 .nightMode .cloze-back .cloze {
   color: inherit;
 }
 
+.nightMode .kw {
+  color: #38bdf8;
+}
+
 @media (max-width: 480px) {
   .card {
     padding: 10px;
-    font-size: 17.5px;
+    font-size: 19px;
   }
 
   .cloze-main {
@@ -144,7 +242,7 @@ img {
 
   .cloze-extra {
     padding: 14px 16px;
-    font-size: 15.5px;
+    font-size: 17px;
   }
 }`;
 
