@@ -1,6 +1,6 @@
 {
   "name": "anki-study-manager",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "Personal Anki study manager, taxonomy, and curriculum workflows",
   "type": "module",
   "scripts": {
@@ -34,6 +34,10 @@
     "describe-io:dry": "node tools/describe-io-cards.mjs --dry-run",
     "template:spelling": "node tools/update-spelling-template.mjs",
     "template:cloze": "node tools/update-cloze-template.mjs",
+    "audit:ab": "node tools/audit-ab-cards.mjs --subject all",
+    "ab:apply:dry": "node tools/apply-ab-2beat.mjs --dry-run",
+    "ab:apply:exec": "node tools/apply-ab-2beat.mjs --execute",
+    "ab:restore": "node tools/apply-ab-2beat.mjs --restore",
     "import-kotlin": "node tools/import-kotlin-course.mjs",
     "audit:math": "node tools/audit-deck.mjs --audit-math"
   },
